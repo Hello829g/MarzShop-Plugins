@@ -1,1 +1,5 @@
+# Chu kỳ đồng bộ số dư TOP 10 (tính bằng giây, tối thiểu 5 giây)
+update-interval-seconds: 60
 
+# Số lượng người chơi hiển thị tối đa trên bảng xếp hạng
+top-limit: 10
