@@ -1,0 +1,26 @@
+name: MarzShop
+main: me.marzshop.MarzShop
+version: '${project.version}'
+api-version: '26.2'
+description: Hệ thống cửa hàng GUI, mua/bán vật phẩm và bảng xếp hạng TOP 10 tiền tệ cho Paper.
+depend:
+  - Vault
+softdepend:
+  - Essentials
+
+commands:
+  shop:
+    description: Mở giao diện cửa hàng MarzShop hoặc quản lý plugin.
+    usage: /shop [reload|help]
+    aliases: [cuahang, mshop]
+
+permissions:
+  marzshop.use:
+    description: Cho phép người chơi mở và giao dịch trong cửa hàng MarzShop.
+    default: true
+  marzshop.admin:
+    description: Cho phép truy cập các chức năng quản trị MarzShop.
+    default: op
+  marzshop.reload:
+    description: Cho phép tải lại toàn bộ file cấu hình của MarzShop.
+    default: op
