@@ -1,1 +1,8 @@
-
+# config.yml
+language: vi
+max-custom-amount: 512
+default-buy-amounts: [1, 8, 16, 32, 64]
+sounds:
+  open-gui: UI_BUTTON_CLICK
+  success: ENTITY_EXPERIENCE_ORB_PICKUP
+  error: ENTITY_VILLAGER_NO
