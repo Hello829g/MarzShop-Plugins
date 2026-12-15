@@ -1,1 +1,23 @@
-
+# shops.yml
+categories:
+  blocks:
+    title: "&b&lKhối Xây Dựng"
+    icon: STONE_BRICKS
+    slot: 11
+    description:
+      - "&7Các loại khối xây dựng phổ biến."
+    items:
+      oak_log:
+        material: OAK_LOG
+        slot: 10
+        buy-price: 25.0
+        sell-price: 8.0
+        lore:
+          - "&7Gỗ sồi nguyên liệu cơ bản."
+      deepslate_diamond_ore:
+        material: DEEPSLATE_DIAMOND_ORE
+        slot: 11
+        buy-price: 450.0
+        sell-price: 180.0
+        lore:
+          - "&7Quặng kim cương đá phiến sét."
