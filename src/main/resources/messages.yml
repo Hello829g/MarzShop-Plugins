@@ -1,1 +1,23 @@
+prefix: "&b&lMarzShop &8» &r"
 
+general:
+  player-only: "&cChỉ người chơi trong game mới có thể dùng lệnh này."
+  no-permission: "&cBạn không có quyền sử dụng tính năng này."
+  reloaded: "&aĐã tải lại toàn bộ cấu hình MarzShop thành công."
+  reload-failed: "&cTải lại cấu hình thất bại. Vui lòng kiểm tra console."
+  unknown-subcommand: "&cLệnh phụ không hợp lệ."
+
+transaction:
+  invalid-session: "&cPhiên giao dịch không hợp lệ, vui lòng mở lại cửa hàng."
+  invalid-amount: "&cSố lượng phải lớn hơn 0 và không vượt quá &f%max%&c."
+  not-buyable: "&cVật phẩm này hiện không thể mua."
+  not-sellable: "&cVật phẩm này không được phép bán trong cửa hàng."
+  insufficient-funds: "&cBạn không đủ tiền. Cần &f%cost%&c."
+  inventory-full: "&cTúi đồ của bạn không đủ chỗ trống để nhận vật phẩm."
+  withdraw-failed: "&cKhông thể trừ tiền: &f%reason%&c."
+  deposit-failed: "&cKhông thể cộng tiền, vật phẩm của bạn đã được hoàn trả an toàn."
+  not-enough-items: "&cBạn chỉ có &f%have%&c vật phẩm, cần &f%need%&c."
+  remove-failed: "&cKhông thể cập nhật túi đồ khi bán vật phẩm."
+  buy-success: "&aĐã mua &f%amount%x %item% &avới tổng chi phí &f%total%&a."
+  partial-buy: "&eĐã giao &f%amount%x %item%&e, hoàn lại &f%refund% &edo túi đồ đầy."
+  sell-success: "&aĐã bán &f%amount%x %item% &avà nhận được &f%total%&a."
