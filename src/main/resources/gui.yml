@@ -1,1 +1,19 @@
+main-menu:
+  size: 54
+  title: "&b&lMARZSHOP &8- &7Cửa Hàng Chính"
+  top10-slot: 40
+  close-slot: 44
 
+category-menu:
+  size: 54
+  title: "&b&lDanh Mục &8- &f%category%"
+  back-slot: 45
+
+trade-menu:
+  back-slot: 18
+  cancel-slot: 22
+  confirm-slot: 24
+
+leaderboard-menu:
+  size: 54
+  back-slot: 49
