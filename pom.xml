@@ -13,7 +13,7 @@
     <description>GUI Shop, Sell, and Top Balance Leaderboard plugin for Paper using Vault and EssentialsX.</description>
 
     <properties>
-        <maven.compiler.release>21</maven.compiler.release>
+        <maven.compiler.release>25</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <paper.api.version>26.2.build.121-stable</paper.api.version>
         <vault.api.version>1.7</vault.api.version>
