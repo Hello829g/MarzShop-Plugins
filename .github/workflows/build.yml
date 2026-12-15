@@ -23,8 +23,15 @@ jobs:
           distribution: 'temurin'
           cache: 'maven'
 
+      - name: Resolve latest Paper 26.2 API version
+        id: paper
+        run: |
+          VERSION=$(curl -s https://repo.papermc.io/repository/maven-public/io/papermc/paper/paper-api/maven-metadata.xml | grep -oE '<version>26\.2[^<]*</version>' | sed -E 's/<\/?version>//g' | tail -n 1)
+          echo "Resolved Paper API: $VERSION"
+          echo "version=$VERSION" >> $GITHUB_OUTPUT
+
       - name: Run tests and package JAR
-        run: mvn -B clean test package
+        run: mvn -B clean test package -Dpaper.api.version=${{ steps.paper.outputs.version }}
 
       - name: Upload built JAR artifact
         uses: actions/upload-artifact@v4
